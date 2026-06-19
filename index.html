@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>九游 · 产品说明与使用指引</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      color: #1e2a3a;
+      line-height: 1.65;
+      padding: 2rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Hero 区域 */
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: #1a2a3a;
+    }
+
+    .hero .sub {
+      margin-top: 0.75rem;
+      font-size: 1.1rem;
+      color: #4a5b6b;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* 卡片网格 */
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+      margin: 2.4rem 0 2.8rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 1.8rem 2rem;
+      border: 1px solid #e1e7ed;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+      transition: box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      color: #12222e;
+      letter-spacing: -0.01em;
+    }
+
+    .card .tag {
+      display: inline-block;
+      background: #eef2f7;
+      color: #2c3e4e;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.2rem 0.8rem;
+      border-radius: 20px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.3px;
+    }
+
+    .card p {
+      margin-bottom: 0.75rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-list {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0.5rem;
+    }
+
+    .highlight-list li {
+      padding: 0.4rem 0 0.4rem 1.3rem;
+      position: relative;
+      font-size: 0.98rem;
+    }
+
+    .highlight-list li::before {
+      content: "·";
+      position: absolute;
+      left: 0;
+      color: #6183a3;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .use-tips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1rem;
+      margin-top: 1rem;
+    }
+
+    .use-tips span {
+      background: #f0f3f8;
+      padding: 0.3rem 1rem 0.3rem 1.1rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      border-left: 3px solid #b0c7da;
+    }
+
+    .faq-item {
+      margin: 1rem 0 0.2rem;
+    }
+
+    .faq-item strong {
+      display: block;
+      font-weight: 500;
+      color: #1e3240;
+      margin-bottom: 0.15rem;
+    }
+
+    .faq-item p {
+      margin-left: 0.2rem;
+      color: #2f4052;
+    }
+
+    .link-sentence {
+      background: #eef3f9;
+      padding: 1.2rem 1.8rem;
+      border-radius: 40px;
+      text-align: center;
+      margin: 1.8rem 0 0.8rem;
+      border: 1px solid #dce4ed;
+      font-size: 1rem;
+    }
+
+    .link-sentence a {
+      color: #1f5480;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dashed #1f5480;
+      padding-bottom: 1px;
+    }
+
+    .link-sentence a:hover {
+      color: #0a2e4a;
+      border-bottom-style: solid;
+    }
+
+    .footnote {
+      text-align: center;
+      color: #6a7a8a;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #dee5ed;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: 3rem 2.5rem;
+      }
+      .hero h1 {
+        font-size: 3rem;
+      }
+      .card {
+        padding: 2.2rem 2.6rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+      .grid .card:first-child {
+        grid-column: 1 / -1;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <h1>九游·产品概览</h1>
+    <div class="sub">围绕关键主题与数字生态，构建清晰的功能理解与使用路径</div>
+  </div>
+
+  <div class="grid">
+    <!-- 摘要卡片 -->
+    <div class="card">
+      <span class="tag">摘要</span>
+      <h2>从主题到场景</h2>
+      <p>“九游”并非一个孤立的名称，它指向一组与信息整合、内容交互及轻量服务相关的功能集合。在当前的数字平台上，用户通过 <a href="https://web-portal-9y.com" style="color:#1f5480; text-decoration: underline; text-underline-offset: 2px;">九游</a> 可以接触到经过筛选的主题模块，这些模块覆盖资讯、工具与社区参考等方向。产品设计侧重于降低使用门槛，让初次接触的人也能较快找到自己需要的板块。</p>
+      <p>整个结构围绕“主题展开”的逻辑组织——每个模块对应一组相关资源，而非杂乱罗列。这意味着你看到的每一个区域都有相对清晰的内容边界。</p>
+    </div>
+
+    <!-- 亮点卡片 -->
+    <div class="card">
+      <span class="tag">亮点</span>
+      <h2>克制的多样与连贯体验</h2>
+      <ul class="highlight-list">
+        <li><strong>主题分区</strong> – 每个模块聚焦一类内容，减少信息过载；区块间有自然承接，而不是跳脱的堆砌。</li>
+        <li><strong>轻量交互</strong> – 页面回应迅速，核心操作直观，不依赖复杂菜单或多次跳转。</li>
+        <li><strong>一致的信息层次</strong> – 标题、摘要、辅助说明形成统一节奏，阅读与浏览的负担较低。</li>
+        <li><strong>适配常见设备</strong> – 从手机到桌面，布局与间距可自动调整，保持基本可用性。</li>
+      </ul>
+      <p style="margin-top: 0.6rem; color: #3b5062;">这些特点并非为了追求花哨，而是希望用户在每次访问时都能依赖可预测的交互模式。</p>
+    </div>
+
+    <!-- 使用建议卡片 -->
+    <div class="card">
+      <span class="tag">使用建议</span>
+      <h2>如何更顺畅地探索</h2>
+      <p>如果你刚接触这个平台，不妨从一个你最感兴趣的主题模块开始。不必一次浏览所有区域——每个模块都可以独立理解。以下是一些常见用法：</p>
+      <div class="use-tips">
+        <span>按需选择模块</span>
+        <span>利用摘要快速判断</span>
+        <span>从主功能区起步</span>
+        <span>留意更新提示</span>
+      </div>
+      <p style="margin-top: 0.8rem;">另外，如果你在使用过程中发现某些模块的加载或显示异常，可以稍后重试或检查网络连接。平台在持续优化，部分区域可能处于渐进式调整中。</p>
+    </div>
+
+    <!-- 可信提示 + FAQ 摘要 -->
+    <div class="card">
+      <span class="tag">可信提示 · FAQ 摘要</span>
+      <h2>常见疑问与可靠认识</h2>
+      <div class="faq-item">
+        <strong>Q：信息是否经过审核？</strong>
+        <p>平台上的主要模块由运营方根据公开内容与授权信息组织，但用户仍应根据自身判断使用。不提供任何形式的绝对保证，也不鼓励盲目依赖单一来源。</p>
+      </div>
+      <div class="faq-item">
+        <strong>Q：需要注册或登录吗？</strong>
+        <p>大部分浏览功能无需注册即可使用。部分互动或个性化功能可能建议登录，但核心阅读与导航不受影响。</p>
+      </div>
+      <div class="faq-item">
+        <strong>Q：内容多久更新一次？</strong>
+        <p>更新频率因模块而异。资讯类区域相对频繁，参考类区域则更稳定。具体可以留意各模块标题附近的日期或版本标记。</p>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.95rem;">更多细节可以直接在对应区域中查找，或通过页面内的索引跳转至相关部分。</p>
+    </div>
+  </div>
+
+  <!-- 嵌入链接的自然句子 -->
+  <div class="link-sentence">
+    若希望直接进入主题区域，可以在浏览器中打开 <a href="https://web-portal-9y.com">九游</a>，并根据首页的模块导航选择你感兴趣的板块。整个页面结构鼓励按需探索，而非强制线性阅读。
+  </div>
+
+  <div class="footnote">
+    本页仅为产品方向的说明性介绍，不构成任何功能承诺。实际使用体验可能因版本或环境而异。
+  </div>
+
+</div>
+</body>
+</html>

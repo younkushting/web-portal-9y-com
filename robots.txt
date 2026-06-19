@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://younkushting.github.io/web-portal-9y-com/sitemap.xml
